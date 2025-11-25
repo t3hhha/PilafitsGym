@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Payment</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Payment for {{ type|capitalize }}</h1>
+        <p>Please scan the QR below to pay <strong>{{ amount }}</strong> using your e-wallet.</p>
+        <img src="c:\Users\User\Downloads\Telegram Desktop\IMG_7678.PNG" alt="QR Code">
+        <br><br>
+        <a href="{{ url_for('success', type=type) }}" class="btn">Confirm Payment</a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Trainers</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Available Trainers</h1>
+        {% for t in trainers %}
+        <div class="card">
+            <h2>{{ t.name }}</h2>
+            <ul>
+                <li><strong>Age:</strong> {{ t.age }}</li>
+                <li><strong>Experience:</strong> {{ t.exp }}</li>
+                <li><strong>Speciality:</strong> {{ t.skill }}</li>
+                <li><strong>Price:</strong> {{ t.price }}</li>
+            </ul>
+        </div>
+        {% endfor %}
+        <a href="/" class="btn">Back</a>
+    </div>
+</body>
+
+</html>

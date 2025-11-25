@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Member Registration</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Member Registration</h1>
+
+        <form method="POST">
+
+            <!-- PERSONAL INFO -->
+            <input type="text" name="full_name" placeholder="Full Name" required>
+            <input type="text" name="nric" placeholder="NRIC (001122-03-4455)" required>
+            <input type="date" name="dob" required>
+            <input type="text" name="gender" placeholder="Gender (Male/Female)" required>
+            <input type="text" name="phone" placeholder="Phone Number" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="text" name="address" placeholder="Residential Address" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+
+            <!-- MEMBERSHIP PLAN -->
+            <select name="membership" required>
+                <option value="">-- Select Membership Plan --</option>
+                <option value="SINGLE">SINGLE</option>
+                <option value="DOUBLE">DOUBLE</option>
+                <option value="FAMILY">FAMILY</option>
+            </select>
+
+            <!-- TRAINER SELECTION -->
+            <select name="trainer" required>
+                <option value="">-- Select A Trainer --</option>
+                <option value="ALI BIN ABU">ALI BIN ABU</option>
+                <option value="KIMBERLY FONG HUI YI">KIMBERLY FONG HUI YI</option>
+                <option value="JONATHAN EDELWIES">JONATHAN EDELWIES</option>
+                <option value="NORIAN NATASYA BINTI YUSUF">NORIAN NATASYA BINTI YUSUF</option>
+                <option value="DEVESH KUMAR A/L CHAKRAPANI">DEVESH KUMAR A/L CHAKRAPANI</option>
+                <option value="NONE">GO WITHOUT A TRAINER</option>
+            </select>
+
+            <button type="submit" class="btn">Proceed to Payment</button>
+        </form>
+
+        <a href="/" class="btn">Back</a>
+    </div>
+</body>
+
+</html>
